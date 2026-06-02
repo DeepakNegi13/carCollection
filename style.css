@@ -1,0 +1,73 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+main{
+    height: 100%;
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr;
+    grid-template-areas: "img1 img2 img2"
+                         "img1 img3 img4"
+                         "img5 img5 img6"
+    ;
+    grid-gap: 5px;
+    padding: 20px 200px;
+    background-image: url(./alec-jones-WDsmqzxy8Ig-unsplash.jpg);
+    background-size: cover;
+    background-position: center;
+}
+.grid-items{
+    border-radius: 25px;
+    overflow: hidden;
+    cursor: pointer;
+
+}
+.grid-items:hover{
+    transition: all ease 0.5s;
+    
+}
+#image1{
+    background-image: url(./roberto-nickson-Yp9FdEqaCdk-unsplash.jpg);
+    background-size: cover;
+    background-position: center;
+    grid-area: img1;
+    
+}
+#image2{
+     background-image: url(lance-asper-Wl6OeSGyOf4-unsplash.jpg);
+    background-size: cover;
+    grid-area: img2;
+    background-position: center;
+}
+#image3{
+     background-image: url(alec-jones-WDsmqzxy8Ig-unsplash.jpg);
+    background-size: cover;
+    background-position: center;
+    grid-area: img3;
+}
+#image4{
+     background-image: url(./alex-mares-HNIykmIJDzg-unsplash.jpg);
+    background-size: cover;
+    background-position: center;
+    grid-area: img4;
+}
+#image5{
+     background-image: url(./olav-tvedt-6lSBynPRaAQ-unsplash.jpg);
+    background-size: cover;
+    background-position: center;
+    grid-area: img5;
+}
+#image6{
+     background-image: url(./aaron-huber-8qYE6LGHW-c-unsplash.jpg);
+    background-size: cover;
+    background-position: center;
+    grid-area: img6;
+}
+
